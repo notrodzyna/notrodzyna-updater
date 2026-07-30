@@ -1,11 +1,11 @@
 {
-  "version": "0.1.3",
-  "notes": "Wersja 1.3",
+  "version": "0.1.4",
+  "notes": "Wersja 1.4 Poprawione błędy, nowe motywy + motyw niespodzianka, nowa opcja compact mode w ustawieniach, wizualne poprawki.",
   "pub_date": "2026-07-10T15:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcXNrWUxMbElNay9BUE5HZnFQY2hPQjhpZXd0dTdvRjZRdXhCQW94K29xeEw3MFFuKzk1RUJDZnVHbExyd0VxVU9iRzFzeDFJUU9aVW5BY1NwdERHSWxxUHZ4NW9rMVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1MzQ3NjE4CWZpbGU6Tm90Um9kenluYV8wLjEuM194NjQtc2V0dXAuZXhlCmk5dmkrV3lOR3FoL0RmTFl4Y3ZPT3A1cVhHVFU1enRHZEI0K2tKd3JBd1Z3ajA5ZGxmRGJFRWtUaG9PbXM3RDJ1d3BRRUtFbHdvREhSNGlyZWluVkNBPT0K",
-      "url": "https://github.com/notrodzyna/notrodzyna-updater/releases/download/v0.1.3/NotRodzyna_0.1.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcXNrWUxMbElNa3gyTEVWZ1VyRFUxV2FxY25NTnVKSVlzb1I0MVRpcGhsdUJ0OTZIMFhSTTB0NDJ3S1ZxK3FwTE9mLzF4dmtjS0ZNUjR2dFRXNXYwU3VzQnl1SksvUVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1NDM2NjE0CWZpbGU6Tm90Um9kenluYV8wLjEuNF94NjQtc2V0dXAuZXhlCk5MOEt0YXNVa0FLalZnZWZaM3czYmgxcElHZDFzTnY4a1NWT0dTRHVVMWR6Ykk3aDRaYi93NDdiWHBLeTI3SVFRYnlKR2cxRi9XZ0xGNGtqTjNVeEFBPT0K",
+      "url": "https://github.com/notrodzyna/notrodzyna-updater/releases/download/v0.1.4/NotRodzyna_0.1.4_x64-setup.exe"
     }
   }
 }
