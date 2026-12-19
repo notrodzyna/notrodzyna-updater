@@ -1,11 +1,11 @@
 {
-  "version": "0.1.5",
-  "notes": "Nowy offline'owy silnik polskich rymów, historia wersji tekstów, rozbudowany Warsztat i mapa utworu, skróty szybkiego panelu, poprawione podświetlanie rymów oraz usprawnienia obsługi bitów i interfejsu.",
-  "pub_date": "2026-08-23T22:51:04Z",
+  "version": "0.1.6",
+  "notes": "Nowy wygląd Chrome z sześcioma tłami oraz klasyczna ruchoma farba. Kliknij podkreślone słowo, aby je poprawić lub dodać do słownika. Nowe rymy PL/ANG, poprawiony licznik sylab i Warsztat. Wycofaliśmy tryb skupienia, historię wersji i panel eksportu. Pliki pozostają na dysku. Przed aktualizacją zapisz otwarty tekst.",
+  "pub_date": "2026-12-19T18:48:01Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcXNrWUxMbElNazJUSFgzZngvOTJwblRZcEp5YllvT1ZpaU9lSU5rcGI0Y2JWa1JMSUYwT0R1VnNoVmwzb0I5Mkp0NEVyNFlNUXR4dmZpTW5heWlseTRJY2tvN0xJMmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3NTI1MzMwCWZpbGU6Tm90Um9kenluYV8wLjEuNV94NjQtc2V0dXAuZXhlCjAra1lqTVYxb3M5MVJYeXB0SHhsSjhDamliVDJsRzBnYitXQkZGVXVTRzlWbEdEQUdPZkRRQnRBV3NaOENDVHdEY3RhWUcrSXJhRVB4MG9YbENlMEJ3PT0K",
-      "url": "https://github.com/notrodzyna/notrodzyna-updater/releases/download/v0.1.5/NotRodzyna_0.1.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcXNrWUxMbElNa3lldzNENEhQRUJCKzh5Um93K0pUb3lCUzhUN1BQNURQUWptd1E5a2svRUdVd2JMeDhuMnRkbW1kV3NHaVlOVFprNFM4cDc5TUxLamEyUUlybVlYL3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA2MDI1CWZpbGU6Tm90Um9kenluYV8wLjEuNl94NjQtc2V0dXAuZXhlCmtlZGprMkxnNDZ4ZjNlbWpRQ0ErL0FhVlBxaHVQekszbDF3QzdCRy96L3dxaXJVTFhPTERmeDgvR1k1M0diUGpDV1JaSlVOcDRuYlZWWVhVQjZVV0NRPT0K",
+      "url": "https://github.com/notrodzyna/notrodzyna-updater/releases/download/v0.1.6/NotRodzyna_0.1.6_x64-setup.exe"
     }
   }
 }
